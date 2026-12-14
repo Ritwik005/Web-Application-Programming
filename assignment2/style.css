@@ -1,0 +1,177 @@
+/* makes the content width fixed */
+* {
+    box-sizing: border-box;
+}
+
+/* Font family for texts,line height and background colors for the webpage and text */
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height:30px;
+    background-color: #167D8D;
+    color:#071B2B;
+
+}
+
+/* Global Color Value for Headings*/
+h1,h2,h3{
+    color: #071B2B;
+}
+
+/* Color, flexbox and margin values for the header */
+header{
+    background-color: #123B36;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top:-10px;
+    margin-left:-10px;
+    margin-right:-10px;
+    margin-bottom:15px;
+    flex-wrap:wrap;
+    
+    
+}
+
+/*Giving nav bar a little space at the bottom within the header */
+nav{
+    margin-bottom:25px;
+}
+
+/* Giving Local Color Values for Headings within the header tag */
+header h1,header h2,header h3{
+    flex:1;
+    color:#A9CDB8;
+}
+
+/*Removing the underline feature of anchor tag within the header and making it flex */
+header nav a{
+    
+    padding:10px;
+    text-decoration: none;
+    color:  #A9CDB8;
+    flex:1;
+}
+
+/* Same as above but globally for all anchor tags and without the flex part (All human written btw) */ 
+a{
+    padding:10px;
+    text-decoration: none;
+    color: #A9CDB8;    
+}
+
+/*Hover color for all anchor tags */
+a:hover{
+    color:black;
+}
+
+/*max-width, flex direction and centering of the elements within main */
+main{
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    margin:0 auto;
+    justify-content: center;
+    flex-wrap:wrap;
+}
+
+/*Card class for all the info blocks with bg colors, rounded corners, padding and a cool border */
+.card{
+    background-color: #3E8E7E;
+    border-radius: 5px;
+    margin-bottom:10px;
+    padding: 10px;
+    border:2px solid #123B36;
+
+}
+
+/*Hovering over the info blocks makes them zoom in a little and have a nice backlight */
+.card:hover{
+    box-shadow: 0 8px 30px #83D7EA;
+    zoom:105%;
+}
+
+/*Making the image rounded */
+img{
+     clip-path: circle(50%);
+}
+
+/*For Goals and interests: to make hobbies and goals flex as rows */
+.interests{
+    display:flex;
+    flex-wrap:wrap;
+    gap:100px;
+    
+}
+
+/*Centering the table and collapsing border */
+table{
+    margin:0 auto;
+    justify-content: center;
+    border-collapse: collapse;
+}
+
+/*Who wouldn't like a different color for the table head? */
+thead{
+    background-color: #123B36;
+}
+
+/*Padding for the table data */
+td{
+    padding: 15px;
+}
+
+/*Isolated name,email and phone inputs and wrapped them within the class 'detail' */
+.details input{
+    width:100%;
+}
+
+/*Increasing the width of the text-area*/
+textarea{
+    width:100%;
+    background-color:#83D7EA;
+}
+
+/*Clicking on textarea makes the box white. */
+textarea:focus{
+    background-color: white;
+}
+
+/*Added cool colors, width size and height for the 'Program' options */
+select{
+    width:100%;
+    background-color:#83D7EA;
+    color:black;
+    height:25px;
+}
+
+/*Hovering over the button makes it change colors (WOW) */
+button:hover{
+    background-color: #071B2B;
+    border:0px;
+    color:white;
+}
+
+/*Background color for all input tags within the form */
+form input{
+    background-color: #83D7EA;
+    border:0px;
+}
+
+/* Clicking on form's input areas makes the boxes white (WOW x2) */
+form input:focus{
+    background-color: white;
+}
+
+
+/*Bg Color, flex-wrap, centering, Text Color for footer */
+footer{
+    background-color: #123B36;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin:0 auto;
+    margin-bottom:15px;
+    flex-wrap:wrap;
+    color: black;
+}

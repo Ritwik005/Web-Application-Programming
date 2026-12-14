@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ritwik Pathak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="top">
+        <h1>Ritwik Pathak</h1>
+        <h3>
+            Computer Engineering Undergraduate - Enthusiastic about Game Development
+        </h3>
+        <nav>
+            <a href="#about">About</a> 
+            <a href="#education">Education</a> 
+            <a href="#interests">Interests</a> 
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <div class="card">
+        <section id="about">
+            
+            <h2>About Me:</h2>
+
+            <img src="images/profile.jpg"
+                alt="Ritwik Pathak" width="150">
+
+            <p>
+                My name is Ritwik Pathak, A computer engineering undergraduate skilled in Unity game development. I am proficient in
+                Python, C++ and C# and exploring new ideas in game development, AI/ML and PC hardware.
+            </p>
+
+            <p>
+                <a href="https://github.com/ritwik005" target="_blank" rel="noopener">Github</a>-where all my projects can be viewed .
+            </p>
+
+        </section>
+        </div>
+
+        <div class="card">
+        <section id="education">
+
+            <h2>Education:</h2>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Completion Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Grade 1 - 10</td>
+                        <td>Nightingale School</td>
+                        <td>2021</td>
+                    </tr>
+
+                    <tr>
+                        <td>Grade 11 - 12</td>
+                        <td>Nightingale College</td>
+                        <td>2023</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bachelor's in Computer Engineering</td>
+                        <td>Advanced College of Engineering and Management</td>
+                        <td>Present</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+        </div>
+        <div class="card">
+        <section id="interests">
+            <h2>Interests & Goals:</h2>
+            
+            <div class="interests">
+
+            <div>
+            <h3><b>My hobbies:</b></h3>
+            <ul>
+                <li>Game Development</li>
+                <li>Video Editing</li>
+                <li>Basketball</li>
+                <li>Hiking</li>
+            </ul>
+            </div>
+
+            <div>
+            <h3><b>My goals this semester:</b></h3>
+            <ol>
+                <li>Explore AI/ML</li>
+                <li>Learn new web development concepts</li>
+                <li>Learn more about hardware</li>
+            </ol>
+            </div>
+
+            </div>
+
+        </section>
+        </div>
+        <div class="card">
+        <section id="contact">
+
+            <h2>Contact Me:</h2>
+
+            <form action="#" method="post">
+                <div class="details">
+                <p>
+                    <label for="fullname">Full Name:</label>
+                    <br>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label>
+                    <br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone:</label>
+                    <br>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+                </p>
+                </div>
+                <fieldset>
+
+                    <legend>Gender</legend>
+
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+
+                </fieldset>
+                <br>    
+                <fieldset>
+                    <label for="program">Program:</label>
+                    <br>
+                    <select id="program" name="program" required>
+
+                        <option value="">Choose an Option</option>
+                        <option value="computer">
+                            BCT
+                        </option>
+                        <option value="electronics">
+                            BEI
+                        </option>
+                        <option value="civil">
+                            BCE
+                        </option>
+
+                    </select>
+                </fieldset>
+                <br>
+                <fieldset>
+
+                    <legend>Interests</legend>
+
+                    <input type="checkbox" id="web" name="interests" value="web">
+                    <label for="web">Web development</label>
+
+                    <input type="checkbox" id="ai" name="interests" value="ai">
+                    <label for="ai">Software Engineering</label>
+
+                    <input type="checkbox" id="networks" name="interests" value="networks">
+                    <label for="networks">Data Engineering</label>
+
+                </fieldset>
+
+                <p>
+                    <label for="message">Message:</label>
+                    <br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </p>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </section>
+        </div>
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 Ritwik Pathak |<a href="#top">Back to top</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
